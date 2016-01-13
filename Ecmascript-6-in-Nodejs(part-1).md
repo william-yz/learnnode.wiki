@@ -42,7 +42,7 @@ console.log(o.age);  //11
 ```
 
 
-#### Object.define(object, property, decorator)
+#### Object.defineProperty(object, property, decorator)
 ```javascript
 Object.defineProperty(o, 'sex', {
   value : 'M',
